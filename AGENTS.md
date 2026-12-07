@@ -1,8 +1,8 @@
 # BEACON COMPUTING INITIATIVE
 
 Lead Developer: Chance Joaquin Boone | Initials: CJB
-Date: 2026-12-06 | Project: P0001 | Document: D000003 | Revision: R0001
-Developer Seal: CJB-DEV-2026-12-06-P0001-D000003-R0001
+Date: 2026-12-06 | Project: P0001 | Document: D000003 | Revision: R0002
+Developer Seal: CJB-DEV-2026-12-06-P0001-D000003-R0002
 Integrity: AGENTS.md.sha256
 
 ## Project identity and document control
@@ -30,3 +30,12 @@ IDs in January. Do not invent numbers or allocate from stale registry copies.
 Proceed if and only if project identity, document allocation, source integrity and
 the task's relevant execution/validation gates pass. State missing evidence explicitly.
 Never change application behavior solely to apply document numbering.
+
+## Historical source preservation
+
+Hash existing source documents byte-for-byte into BCI-SOURCE-DOCUMENTS.json.
+Keep their original headers, bytes, embedded dates and available filesystem times.
+Record source timestamps separately from the audit/seal issue date. Preserve exact
+Git author and committer timestamps; Git path history is not proof of original
+creation time. Cross-check references against developer logs and flag missing or
+conflicting evidence. Never silently change source dates to make a log match.
